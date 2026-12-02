@@ -2,7 +2,7 @@
 title: "Sinbiose"
 date: 2026-10-27
 type: "page"
-featured_image: "/images/CApa_Site2.png" 
+featured_image: "/images/capa_site.png" 
 description: "Projeto Sinbiose"
 ---
 ## Nossas Áreas
@@ -27,9 +27,9 @@ description: "Projeto Sinbiose"
       <!-- Bloco 3 -->
       <div class="area-card">
         <div class="area-icon">🌱</div>
-        <h3>Atualizações</h3>
-        <p>Iniciativas em andamento</p>
-        <a href="/projetos/sinbiose/atualizacoes" class="area-btn">Novidades</a>
+        <h3>Eventos</h3>
+        <p></p>
+        <a href="/projetos/sinbiose/eventos" class="area-btn">Novidades</a>
       </div>  
     </div>
   </div>

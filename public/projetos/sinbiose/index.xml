@@ -1,12 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Sinbiose on Lacos21</title>
-    <link>http://localhost:1313/projetos/sinbiose/</link>
-    <description>Recent content in Sinbiose on Lacos21</description>
-    <generator>Hugo</generator>
-    <language>pt-br</language>
-    <lastBuildDate></lastBuildDate>
-    <atom:link href="http://localhost:1313/projetos/sinbiose/index.xml" rel="self" type="application/rss+xml" />
-  </channel>
+	<channel>
+		<title>Sinbiose on Lacos21</title>
+		<link>http://localhost:1313/projetos/sinbiose/</link>
+		<description>Recent content in Sinbiose on Lacos21</description>
+		<generator>Hugo</generator>
+		<language>pt-br</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 27 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/projetos/sinbiose/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sinbiose</title>
+				<link>http://localhost:1313/projetos/sinbiose/introducao/introducao/</link>
+				<pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projetos/sinbiose/introducao/introducao/</guid>
+				<description>&lt;h1 id=&#34;conheça-o-equidados&#34;&gt;Conheça o EquiDados&lt;/h1&gt;&#xA;&lt;p&gt;O EQuiDados é um projeto aprovado na Chamada CNPq/MMA/CONFAP – SinBiose, sob o título &lt;strong&gt;Justiça de dados de conservação e incerteza de dados de biodiversidade: como vieses e lacunas em dados de biodiversidade global influenciam decisões de conservação e comunidades locais&lt;/strong&gt;.É um projeto de pesquisa interdisciplinar e de síntese, coordenado pelo Prof. Dr. Richard Ladle a partir da Universidade Federal de Alagoas (UFAL), no âmbito do Laboratório de Conservação no Século XXI, o grupo une dados de biodiversidade em diferentes escalas a pautas de Conservação, Incerterza e Justiça de Dados em parceria com instituições ao redor do mundo.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
